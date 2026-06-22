@@ -1,0 +1,6 @@
+fastapi>=0.115
+uvicorn>=0.34
+sqlalchemy>=2.0
+aiofiles
+python-multipart
+httpx

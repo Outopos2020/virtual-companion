@@ -1,0 +1,14 @@
+app = "virtual-companion"
+primary_region = "nrt"
+
+[build]
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+
+[mounts]
+  source = "companion_data"
+  destination = "/app/data"
